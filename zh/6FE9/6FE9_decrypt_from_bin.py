@@ -222,14 +222,13 @@ def main():
     
     lines.append(f"0x0470 E-Mail, Mail Login ID: {get_string(decrypted_data, 0x0470, 0x04B0)}")
     lines.append(f"0x04B0 E-Mail, Server Config URL: {get_string(decrypted_data, 0x04B0, 0x0500)}")
-    lines.append(f"0x0500 E-Mail, E-Mail Address: {get_string(decrypted_data, 0x0500, 0x0580)}")
+    lines.append(f"0x0500 E-Mail, E-Mail Address: {get_string(decrypted_data, 0x0500, 0x0581)}")
     
     lines.append("")
     # ==== 尾部 / 未知项 ====
     # ==== Footer / Unknowns ====
-    b_0580 = decrypted_data[0x0580]
-    str_0580 = get_string(decrypted_data, 0x0581, 0x0600)
-    lines.append(f"0x0580 Phone Number: 0x{b_0580:02X} {str_0580}".strip())
+    str_0581 = get_string(decrypted_data, 0x0581, 0x0600)
+    lines.append(f"0x0581 Phone Number: {str_0581}".strip())
     
     lines.append("")
     lines.append(f"0x0708 Unknown (HEX): {get_hex(decrypted_data, 0x0708, 4)}")
