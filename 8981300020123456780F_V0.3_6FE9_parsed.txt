@@ -24,7 +24,7 @@ EZWeb
 0x04B0 E-Mail, Server Config URL: http://imutl.ezweb.ne.jp/cgi2001/utl_menu.cgi
 0x0500 E-Mail, E-Mail Address: UnDual-SIM_FW-0.3@WN3DL.2026
 
-0x0580 Phone Number: 09012345678
+0x0581 Phone Number: 09012345678
 
 0x0708 Unknown (HEX): 00 02 6E BE
 0x070C Unknown (HEX): 1F 7D 26 A3 A9 DE 7B 6D F6 33 3E A6 EC 06 C2 4F
